@@ -3,7 +3,7 @@
 출퇴근·연차·월별 초과근무 정산을 관리하는 사내 근태관리 웹 서비스
 
 - 개인 프로젝트. 2025.07 ~ 현재
-- [서비스 데모](https://office-commute.com)
+- AWS EC2에 배포해 운영했으며, 현재 서버는 내려 둔 상태입니다 ([배포 기록](docs/DEPLOY_LOG_2026-08.md))
 
 ## 핵심 문제 해결
 - 동시에 도착한 출근 요청에도 DB UNIQUE 제약으로 직원별 하루 1건의 출근 기록을 보장 ([최초 UNIQUE 제약 및 동시성 테스트: 94dc4e2](https://github.com/limhjun/office-commute/commit/94dc4e220781413c9794f44d940601a0e9aeaa53), [중복 출근 409 처리 개선: PR #32](https://github.com/limhjun/office-commute/pull/32))
